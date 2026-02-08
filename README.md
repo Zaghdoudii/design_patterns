@@ -1,0 +1,65 @@
+# Design Patterns
+
+Les **Design Patterns** (patrons de conception) sont des solutions réutilisables à des problèmes courants en développement logiciel. Ils représentent les meilleures pratiques développées par des programmeurs expérimentés et permettent de créer un code plus maintenable, flexible et compréhensible.
+
+---
+
+## Patterns disponibles
+
+| Pattern | Type | Description |
+|---------|------|-------------|
+| [Decorator](./decorator/) | Structurel | Ajoute dynamiquement des responsabilités à un objet sans modifier sa classe |
+| [Factory](./factory/) | Créationnel | Crée des objets sans exposer la logique de création au client |
+| [Adapter](./adapter/) | Structurel | Permet à des interfaces incompatibles de travailler ensemble |
+
+---
+
+## Catégories de Design Patterns
+
+### Patterns Créationnels
+Gèrent la création d'objets.
+- **Factory** ✅
+- Abstract Factory
+- Singleton
+- Builder
+- Prototype
+
+### Patterns Structurels
+Organisent les classes et objets pour former des structures.
+- **Adapter** ✅
+- **Decorator** ✅
+- Facade
+- Proxy
+- Bridge
+- Composite
+- Flyweight
+
+### Patterns Comportementaux
+Gèrent la communication entre objets.
+- Observer
+- Strategy
+- Command
+- State
+- Template Method
+- Iterator
+- Mediator
+- Chain of Responsibility
+- Visitor
+- Memento
+
+---
+
+## Technologies
+- Java 21
+- Spring Boot 3.4.0
+- Maven
+- JUnit 5
+
+## Exécution
+
+```bash
+# Tester un projet spécifique
+cd factory && mvn clean test
+cd adapter && mvn clean test
+cd decorator && mvn clean test
+```
