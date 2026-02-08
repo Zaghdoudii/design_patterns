@@ -1,0 +1,14 @@
+com\example\factory\forme\FormeFactory.class
+com\example\factory\vehicule\VoitureFactory.class
+com\example\factory\forme\Rectangle.class
+com\example\factory\forme\Cercle.class
+com\example\factory\vehicule\Vehicule.class
+com\example\factory\forme\Forme.class
+com\example\factory\vehicule\Moto.class
+com\example\factory\vehicule\VeloFactory.class
+com\example\factory\FactoryApplication.class
+com\example\factory\vehicule\MotoFactory.class
+com\example\factory\vehicule\Voiture.class
+com\example\factory\vehicule\VehiculeFactory.class
+com\example\factory\forme\Triangle.class
+com\example\factory\vehicule\Velo.class
