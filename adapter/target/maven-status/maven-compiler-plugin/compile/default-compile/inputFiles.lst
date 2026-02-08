@@ -1,0 +1,10 @@
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\AdapterApplication.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\media\AdaptateurMedia.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\media\LecteurAudio.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\media\LecteurMp3.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\media\LecteurMp4.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\media\LecteurVlc.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\prise\AdaptateurPrise.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\prise\AppareilEuropeen.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\prise\PriseAmericaine.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\adapter\src\main\java\com\example\adapter\prise\PriseEuropeenne.java

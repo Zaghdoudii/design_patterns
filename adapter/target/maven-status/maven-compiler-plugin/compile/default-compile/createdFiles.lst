@@ -1,0 +1,10 @@
+com\example\adapter\prise\AppareilEuropeen.class
+com\example\adapter\prise\AdaptateurPrise.class
+com\example\adapter\media\LecteurAudio.class
+com\example\adapter\prise\PriseEuropeenne.class
+com\example\adapter\media\LecteurVlc.class
+com\example\adapter\prise\PriseAmericaine.class
+com\example\adapter\media\LecteurMp4.class
+com\example\adapter\media\AdaptateurMedia.class
+com\example\adapter\media\LecteurMp3.class
+com\example\adapter\AdapterApplication.class
