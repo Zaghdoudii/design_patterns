@@ -1,0 +1,14 @@
+com\example\observer\meteo\AffichageConditions.class
+com\example\observer\newsletter\NewsletterController.class
+com\example\observer\meteo\StationMeteo.class
+com\example\observer\meteo\MeteoController.class
+com\example\observer\newsletter\AbonneEmail.class
+com\example\observer\ObserverApplication.class
+com\example\observer\meteo\Observer.class
+com\example\observer\meteo\AffichagePrevisions.class
+com\example\observer\newsletter\Newsletter.class
+com\example\observer\newsletter\Abonne.class
+com\example\observer\meteo\AffichageStatistiques.class
+com\example\observer\meteo\Sujet.class
+com\example\observer\newsletter\Article.class
+com\example\observer\newsletter\Notification.class
