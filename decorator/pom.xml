@@ -16,7 +16,7 @@
     <artifactId>decorator-pattern-demo</artifactId>
     <version>1.0.0</version>
     <name>Decorator Pattern Demo</name>
-    <description>Démonstration du Design Pattern Decorator avec Spring Boot</description>
+    <description>Demonstration du Design Pattern Decorator</description>
 
     <properties>
         <java.version>21</java.version>
