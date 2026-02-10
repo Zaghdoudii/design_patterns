@@ -10,6 +10,7 @@ Les **Design Patterns** (patrons de conception) sont des solutions réutilisable
 |---------|------|-------------|
 | [Decorator](./decorator/) | Structurel | Ajoute dynamiquement des responsabilités à un objet sans modifier sa classe |
 | [Factory](./factory/) | Créationnel | Crée des objets sans exposer la logique de création au client |
+| [Singleton](./singleton/) | Créationnel | Garantit qu'une classe n'a qu'une seule instance avec un point d'accès global |
 | [Adapter](./adapter/) | Structurel | Permet à des interfaces incompatibles de travailler ensemble |
 | [Strategy](./strategy/) | Comportemental | Définit une famille d'algorithmes interchangeables à l'exécution |
 
@@ -21,7 +22,7 @@ Les **Design Patterns** (patrons de conception) sont des solutions réutilisable
 Gèrent la création d'objets.
 - **Factory** ✅
 - Abstract Factory
-- Singleton
+- **Singleton** ✅
 - Builder
 - Prototype
 
@@ -61,6 +62,7 @@ Gèrent la communication entre objets.
 ```bash
 # Tester un projet spécifique
 cd factory && mvn clean test
+cd singleton && mvn clean test
 cd adapter && mvn clean test
 cd decorator && mvn clean test
 cd strategy && mvn clean test

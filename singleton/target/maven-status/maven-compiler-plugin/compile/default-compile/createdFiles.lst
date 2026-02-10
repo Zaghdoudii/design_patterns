@@ -1,0 +1,10 @@
+com\example\singleton\configuration\ConfigurationManager.class
+com\example\singleton\logger\ApplicationLogger$LogStatistics.class
+com\example\singleton\configuration\ConfigurationController.class
+com\example\singleton\logger\ApplicationLogger$SingletonHelper.class
+com\example\singleton\logger\ApplicationLogger$1.class
+com\example\singleton\logger\LogLevel.class
+com\example\singleton\logger\LogEntry.class
+com\example\singleton\logger\LoggerController.class
+com\example\singleton\logger\ApplicationLogger.class
+com\example\singleton\SingletonApplication.class
