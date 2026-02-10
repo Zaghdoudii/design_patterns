@@ -11,6 +11,7 @@ Les **Design Patterns** (patrons de conception) sont des solutions réutilisable
 | [Decorator](./decorator/) | Structurel | Ajoute dynamiquement des responsabilités à un objet sans modifier sa classe |
 | [Factory](./factory/) | Créationnel | Crée des objets sans exposer la logique de création au client |
 | [Adapter](./adapter/) | Structurel | Permet à des interfaces incompatibles de travailler ensemble |
+| [Strategy](./strategy/) | Comportemental | Définit une famille d'algorithmes interchangeables à l'exécution |
 
 ---
 
@@ -37,7 +38,7 @@ Organisent les classes et objets pour former des structures.
 ### Patterns Comportementaux
 Gèrent la communication entre objets.
 - Observer
-- Strategy
+- **Strategy** ✅
 - Command
 - State
 - Template Method
@@ -62,4 +63,5 @@ Gèrent la communication entre objets.
 cd factory && mvn clean test
 cd adapter && mvn clean test
 cd decorator && mvn clean test
+cd strategy && mvn clean test
 ```

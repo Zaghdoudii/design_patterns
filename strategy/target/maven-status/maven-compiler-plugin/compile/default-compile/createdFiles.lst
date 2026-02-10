@@ -1,0 +1,12 @@
+com\example\strategy\compression\CompressionZip.class
+com\example\strategy\compression\StrategyCompression.class
+com\example\strategy\paiement\PaiementPayPal.class
+com\example\strategy\paiement\PanierAchat$Article.class
+com\example\strategy\paiement\PaiementCryptomonnaie.class
+com\example\strategy\compression\GestionnaireFichiers.class
+com\example\strategy\compression\CompressionRar.class
+com\example\strategy\paiement\PaiementCarteBancaire.class
+com\example\strategy\paiement\StrategyPaiement.class
+com\example\strategy\paiement\PanierAchat.class
+com\example\strategy\StrategyApplication.class
+com\example\strategy\compression\CompressionGzip.class

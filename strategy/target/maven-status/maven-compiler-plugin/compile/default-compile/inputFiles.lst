@@ -1,0 +1,11 @@
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\compression\CompressionGzip.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\compression\CompressionRar.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\compression\CompressionZip.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\compression\GestionnaireFichiers.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\compression\StrategyCompression.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\paiement\PaiementCarteBancaire.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\paiement\PaiementCryptomonnaie.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\paiement\PaiementPayPal.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\paiement\PanierAchat.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\paiement\StrategyPaiement.java
+C:\Users\moham\OneDrive\Bureau\design_patterns\strategy\src\main\java\com\example\strategy\StrategyApplication.java
